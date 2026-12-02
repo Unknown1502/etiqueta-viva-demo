@@ -1,0 +1,7 @@
+# HTTP response headers for hosts that read this file (Netlify, Cloudflare Pages). GitHub Pages ignores it and cannot set headers
+# at all (docs/18 §3, D-06): on that host the <meta> CSP in index.html is the only policy and frame-ancestors cannot be enforced.
+# The CSP below must equal the <meta> CSP in index.html plus frame-ancestors (checked by tests-ts/security-headers.test.ts).
+/*
+  Content-Security-Policy: default-src 'self'; img-src 'self' blob: data:; style-src 'self'; script-src 'self'; connect-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'self'; object-src 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer

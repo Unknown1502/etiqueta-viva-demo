@@ -1,0 +1,1711 @@
+{
+  "builtAt": "2026-11-27T00:00:00+00:00",
+  "capabilityGates": {
+    "guideMatching": {
+      "corpusManifestSha256": "1246d237a14d4270a21c0d9ab601eda62faf985e681985af7ccfa87c39bad149",
+      "decision": "INCOMPLETE",
+      "resultSha256": "4bb19901a4766181a34cf36a762cb4acdf2edf1b58e662ccfd2a7a5e967be745",
+      "runId": "da9c27e42cdced80"
+    }
+  },
+  "contentHash": "f8b860731b65ba6f2014cb3442639336d86bb8c1ffcd2eb487cba0fb967a8572",
+  "coverage": {
+    "ambiguous": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "awaitingReview": {
+      "count": 35,
+      "percentOfStatements": 100.0
+    },
+    "guideExact": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "humanReviewed": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "note": "Counts are per source and are not summed into one percentage.",
+    "officialLabelTranslation": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "rejected": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "staleVersion": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "statements": 35,
+    "template": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "untranslated": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    }
+  },
+  "guide": {
+    "edition": "STGPL-2e-2024-12",
+    "verifiedEntries": 0
+  },
+  "label": {
+    "acceptedDate": "2022-08-24",
+    "complete": true,
+    "documentBytes": 724611,
+    "documentDisclosure": "Main label — derived extract, pages 1–40 of the source PDF. Not an independently published EPA file.",
+    "documentKind": "DERIVED_PAGE_EXTRACT",
+    "documentPageRange": [
+      1,
+      40
+    ],
+    "documentParentSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+    "documentPath": "labels/087290-00035-20220824-main-p01-40.pdf",
+    "documentSha256": "b9cd360ca20cb5c4417264f2be7dd2ab44f215c277f6f3340917a99d745d012f",
+    "labelFileId": "087290-00035-20220824",
+    "pages": 49,
+    "sha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+    "unreadablePages": [],
+    "url": "https://www3.epa.gov/pesticides/chem_search/ppls/087290-00035-20220824.pdf",
+    "versions": [
+      "087290-00035-20220824"
+    ]
+  },
+  "product": {
+    "aliases": [
+      "87290-35"
+    ],
+    "dataMode": "PREBUILT_STATIC",
+    "decisionNumber": "578845",
+    "lastRefreshedAt": "2026-11-26",
+    "name": "WILLOWOOD PARAQUAT CONCENTRATE",
+    "productId": "87290-35",
+    "registrant": "GENERIC CROP SCIENCE, LCC (as recorded in PPLS)",
+    "relationships": [
+      {
+        "brandStatus": "ACTIVE",
+        "name": "FBN Paraquat 3 SL",
+        "provenance": {
+          "field": "altbrandnames",
+          "recordPath": "benchmark/g1/corpus/ppls/87290-35.json",
+          "recordSha256": "7d4f051c4e2f28d4348e75530d404744eab17896b6a8ba4000938d026875b6e5",
+          "source": "EPA_PPLS"
+        },
+        "regNo": "87290-35",
+        "type": "ALTERNATE_BRAND"
+      },
+      {
+        "brandStatus": "ACTIVE",
+        "name": "Farmers First TM Paraquat 3 SL",
+        "provenance": {
+          "field": "altbrandnames",
+          "recordPath": "benchmark/g1/corpus/ppls/87290-35.json",
+          "recordSha256": "7d4f051c4e2f28d4348e75530d404744eab17896b6a8ba4000938d026875b6e5",
+          "source": "EPA_PPLS"
+        },
+        "regNo": "87290-35",
+        "type": "ALTERNATE_BRAND"
+      },
+      {
+        "brandStatus": "ACTIVE",
+        "name": "WILLOWOOD PARAQUAT 3SL",
+        "provenance": {
+          "field": "altbrandnames",
+          "recordPath": "benchmark/g1/corpus/ppls/87290-35.json",
+          "recordSha256": "7d4f051c4e2f28d4348e75530d404744eab17896b6a8ba4000938d026875b6e5",
+          "source": "EPA_PPLS"
+        },
+        "regNo": "87290-35",
+        "type": "ALTERNATE_BRAND"
+      }
+    ],
+    "restrictedUse": true,
+    "signalWord": "DANGER",
+    "sourceDocuments": [
+      {
+        "containerBytes": 995406,
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "derivedExtract": {
+          "bytes": 724611,
+          "disclosure": "Main label — derived extract, pages 1–40 of the source PDF. Not an independently published EPA file.",
+          "documentPath": "labels/087290-00035-20220824-main-p01-40.pdf",
+          "kind": "DERIVED_PAGE_EXTRACT",
+          "pageRange": [
+            1,
+            40
+          ],
+          "parentContainerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+          "sha256": "b9cd360ca20cb5c4417264f2be7dd2ab44f215c277f6f3340917a99d745d012f"
+        },
+        "documentDate": "2022-08-24",
+        "documentId": "087290-00035-20220824-main-2022-08-24",
+        "kind": "MAIN_LABEL_FILE",
+        "labelFileId": "087290-00035-20220824",
+        "pageContentDigest": {
+          "algorithm": "ev-page-content-sha256",
+          "isOriginalFileHash": false,
+          "pages": [
+            1,
+            40
+          ],
+          "role": "DERIVED_SECONDARY_IDENTIFIER",
+          "sha256": "b129a842eeb84e0f3acf396412beed9b1897544cfd2d2f3be3484acb8ee17d14",
+          "version": 1
+        },
+        "pageRange": [
+          1,
+          40
+        ],
+        "productId": "87290-35",
+        "provenanceNote": "Main PPLS label file accepted 2022-08-24 under EPA Decision 578845. Pages 1-2 are EPA correspondence; main labeling follows.",
+        "schemaVersion": "1.0.0",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/087290-00035-20220824.pdf",
+        "workerAccess": "ALLOWED"
+      },
+      {
+        "approvalNotationDate": "2018-11-14",
+        "containedInDocumentId": "087290-00035-20220824-main-2022-08-24",
+        "containerBytes": 995406,
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "documentDate": "2018-08-31",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "kind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+        "labelFileId": "087290-00035-20220824",
+        "pageContentDigest": {
+          "algorithm": "ev-page-content-sha256",
+          "isOriginalFileHash": false,
+          "pages": [
+            41,
+            49
+          ],
+          "role": "DERIVED_SECONDARY_IDENTIFIER",
+          "sha256": "693d28dc27770a844b32b97e7e2840a7602c6e913843d341aedfaaf716de5dcb",
+          "version": 1
+        },
+        "pageRange": [
+          41,
+          49
+        ],
+        "productId": "87290-35",
+        "provenanceNote": "Related supplemental material identifies August 31, 2018 and carries an EPA Approved Nov. 14, 2018 notation. It is versioned separately; this import does not claim the Spanish wording was newly approved in 2022 or separately reviewed as a translation.",
+        "schemaVersion": "1.0.0",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/087290-00035-20220824.pdf",
+        "workerAccess": "REVIEWER_ONLY"
+      }
+    ],
+    "status": "Active"
+  },
+  "schemaVersion": "1.0.0",
+  "statements": [
+    {
+      "bbox": [
+        72.28,
+        119.48,
+        228.1,
+        219.91
+      ],
+      "en": "NEVER TRANSFER THIS PRODUCT INTO FOOD OR BEVERAGE CONTAINERS OR CONTAINERS NOT EXPLICITLY INTENDED FOR PESTICIDES.",
+      "enSha256": "1d00ece7e4760718937c890a66fab386b92e9abce4f750ed4d5b0b61126c7e3f",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          72.28,
+          119.48,
+          228.1,
+          219.91
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p42-T1-R02.png",
+        "cropSha256": "28b78f19a37a441d6efff2ed1fe135c983f9f0eb35f279fba3bca7b249f5e4b1",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 42,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 41,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p42-T1-R02",
+      "page": 42,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        72.28,
+        219.9,
+        228.1,
+        320.51
+      ],
+      "en": "ONE SIP CAN KILL.",
+      "enSha256": "f760f2c3bb8ad300c281537028b3cd415bf6797c5f6a6e62bf140834dae7e42c",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          72.28,
+          219.9,
+          228.1,
+          320.51
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p42-T1-R03.png",
+        "cropSha256": "941d8e41df9bf4e1457e5484a65edf8f76d5906ef78f5ea22f9bcda896a0c858",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 42,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 41,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p42-T1-R03",
+      "page": 42,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        72.28,
+        320.5,
+        228.1,
+        420.87
+      ],
+      "en": "CONTACT WITH SKIN MAY RESULT IN POISONING.",
+      "enSha256": "313ae5620ffa28e8543e9331f99ee4f508ca44e965f3691e2941159b0d7acd6c",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          72.28,
+          320.5,
+          228.1,
+          420.87
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p42-T1-R04.png",
+        "cropSha256": "a0a17ff3ce30ce19de52594a3a373e4b794daf688addd79aa2fc38328ffc79ac",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 42,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 41,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p42-T1-R04",
+      "page": 42,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        72.28,
+        420.86,
+        228.1,
+        521.22
+      ],
+      "en": "EXPOSURE TO EYES MAY CAUSE SUBSTANTIAL EYE INJURY.",
+      "enSha256": "881fa20df6c3019f1d085719242d54e65595b1121c5b85c6a5b028adb2bcbba7",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          72.28,
+          420.86,
+          228.1,
+          521.22
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p42-T1-R05.png",
+        "cropSha256": "ba0c261dc5b764520acc0d4cb955a27a7cc3cc90ba8defb98a2968f73c20c6e5",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 42,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 41,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p42-T1-R05",
+      "page": 42,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        72.28,
+        521.21,
+        228.1,
+        621.8
+      ],
+      "en": "PARAQUAT SHOULD ALWAYS BE STORED TIGHTLY CLOSED IN ORIGINAL CONTAINER, AND IN A LOCKED PLACE AWAY FROM CHILDREN AND ANIMALS.",
+      "enSha256": "01f7d2413d4a3708f9fd4eac15f8426d1c8e10d79ff06dd4f13d6ab48aeabd97",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          72.28,
+          521.21,
+          228.1,
+          621.8
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p42-T1-R06.png",
+        "cropSha256": "d642829f16026838b6b7da8dcaac8a9ca17ed1885c9c8ac78317acc77f02cece",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 42,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 41,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p42-T1-R06",
+      "page": 42,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        72.26,
+        90.02,
+        228.1,
+        190.4
+      ],
+      "en": "READ ENTIRE LABEL PRIOR TO USING THIS PRODUCT.",
+      "enSha256": "b06c15391954803d05ea4850d8e9d22be401001afc8536c2053d97f1c81d332f",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          72.26,
+          90.02,
+          228.1,
+          190.4
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p43-T1-R01.png",
+        "cropSha256": "82bd8404844119be825d3d08971a37f42746b756a491927eb7a618df697f7fc7",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 43,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 42,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p43-T1-R01",
+      "page": 43,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.85,
+        88.01,
+        274.69,
+        286.04
+      ],
+      "en": "[Willowood Paraquat 3 SL] {or} [this product] contains the active ingredient paraquat dichloride (paraquat). People have died from accidentally drinking paraquat containing products that had been transferred into a beverage container, such as a water bottle or other drink bottle. It is also highly corrosive and can cause severe skin and eye damage including 3rddegree burns. Inhalation exposure may result in serious respiratory effects. FATAL if swallowed or inhaled.",
+      "enSha256": "3dff20dba32e15e05e4633455fb611897746eb5f361da5c4fb5e708d7667f668",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.85,
+          88.01,
+          274.69,
+          286.04
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p44-T1-R02.png",
+        "cropSha256": "b5ab8c78e156527cc11262b961fb9c5d1571adaf42f531c0c5d8c7fff2dad20b",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 44,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 43,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p44-T1-R02",
+      "page": 44,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        46.1,
+        286.03,
+        191.12,
+        304.91
+      ],
+      "en": "PROPER STORAGE AND",
+      "enSha256": "c80e3b1ad163fbfd8d0bfc385b8d30115fb171bbbf0e3b7c287e7445c28f9a47",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          46.1,
+          286.03,
+          191.12,
+          304.91
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p44-T1-R03.png",
+        "cropSha256": "c1d2d1880423d2ab3d00bc3c2f26e6d8b9a069c2cc6e5963b7b44a1720599953",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 44,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 43,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p44-T1-R03",
+      "page": 44,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.85,
+        323.74,
+        196.64,
+        464.07
+      ],
+      "en": "NEVER TRANSFER [Willowood Paraquat 3 SL] {or} [this product] INTO FOOD OR BEVERAGE CONTAINERS OR CONTAINERS NOT EXPLICITLY INTENDED FOR WILLOWOOD PARAQUAT 3 SL.",
+      "enSha256": "d437322a56f720aa54cf6c807dc7dfa459a955b3ff9100f3a1e7c8d7a70ed583",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.85,
+          323.74,
+          196.64,
+          464.07
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p44-T1-R05.png",
+        "cropSha256": "e7ff779c684340613c8450183187b2f69c827b4a0e8140415d31f27bfb47dfbd",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 44,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 43,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p44-T1-R05",
+      "page": 44,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.85,
+        464.06,
+        196.64,
+        567.32
+      ],
+      "en": "ONE SIP CAN KILL.",
+      "enSha256": "f760f2c3bb8ad300c281537028b3cd415bf6797c5f6a6e62bf140834dae7e42c",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.85,
+          464.06,
+          196.64,
+          567.32
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p44-T1-R06.png",
+        "cropSha256": "2600758d51e99c01c0152959062cbe1c9fa7daeb32333c0f8489730d66bca561",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 44,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 43,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p44-T1-R06",
+      "page": 44,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.85,
+        567.31,
+        196.64,
+        670.31
+      ],
+      "en": "CONTACT WITH SKIN MAY RESULT IN POISONING.",
+      "enSha256": "313ae5620ffa28e8543e9331f99ee4f508ca44e965f3691e2941159b0d7acd6c",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.85,
+          567.31,
+          196.64,
+          670.31
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p44-T1-R07.png",
+        "cropSha256": "fbd63c44a0556c14dfc5e9a96be1b769dfe603909aa1bd603fa77442db6d5e1a",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 44,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 43,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p44-T1-R07",
+      "page": 44,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.83,
+        62.66,
+        196.63,
+        165.66
+      ],
+      "en": "EXPOSURE TO EYES MAY CAUSE SUBSTANTIAL EYE INJURY.",
+      "enSha256": "881fa20df6c3019f1d085719242d54e65595b1121c5b85c6a5b028adb2bcbba7",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.83,
+          62.66,
+          196.63,
+          165.66
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p45-T1-R01.png",
+        "cropSha256": "66e25e7f7223f6f8bbdb595fa523370cf6d67b43fe076086525f6b1051023441",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 45,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 44,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p45-T1-R01",
+      "page": 45,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.83,
+        165.65,
+        196.63,
+        268.67
+      ],
+      "en": "PARAQUAT SHOULD ALWAYS BE STORED TIGHTLY CLOSED IN ORIGINAL CONTAINER, AND IN A LOCKED PLACE AWAY FROM CHILDREN AND ANIMALS.",
+      "enSha256": "01f7d2413d4a3708f9fd4eac15f8426d1c8e10d79ff06dd4f13d6ab48aeabd97",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.83,
+          165.65,
+          196.63,
+          268.67
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p45-T1-R02.png",
+        "cropSha256": "e2e18f866540f6e99f9735f43b1060a4d4254c813789bf1dd3654bac56a95d2c",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 45,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 44,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p45-T1-R02",
+      "page": 45,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.83,
+        268.66,
+        196.63,
+        371.89
+      ],
+      "en": "READ ENTIRE LABEL PRIOR TO USING THIS PRODUCT.",
+      "enSha256": "b06c15391954803d05ea4850d8e9d22be401001afc8536c2053d97f1c81d332f",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.83,
+          268.66,
+          196.63,
+          371.89
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p45-T1-R03.png",
+        "cropSha256": "a9a9e2cc7f3f3dcbeabed70f426397c125022c11d6876d3eac184648280ee08e",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 45,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 44,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p45-T1-R03",
+      "page": 45,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.83,
+        371.88,
+        274.69,
+        438.99
+      ],
+      "en": "DISREGARDING LABEL DIRECTIONS IS A VIOLATION OF FEDERAL LAW AND IS PUNISHABLE BY SUCH.",
+      "enSha256": "99f9393f15980b6934d5f72698f3f6e7dc80c3f12849c5e4781984c848a5f74a",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.83,
+          371.88,
+          274.69,
+          438.99
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p45-T1-R04.png",
+        "cropSha256": "1b29f976d35f6d7b106a255e14066a91efd3a9c17c2942890cb1ec8801a459de",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 45,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 44,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p45-T1-R04",
+      "page": 45,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        46.1,
+        438.98,
+        269.17,
+        462.03
+      ],
+      "en": "USE REQUIREMENTS",
+      "enSha256": "d5a8645a014f3d29e93a9d48cd64ff0630fbe419214dc2d22f1de977f5845262",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          46.1,
+          438.98,
+          269.17,
+          462.03
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p45-T1-R05.png",
+        "cropSha256": "a4c067bb85c47378bda931cc9cc8537b33522cf187ecbaa03166e5b630848268",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 45,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 44,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p45-T1-R05",
+      "page": 45,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.83,
+        462.02,
+        274.69,
+        515.22
+      ],
+      "en": "(cid:120) TO PREVENT SEVERE INJURY OR DEATH, FOLLOW ALL LABEL RQUIREMENTS.",
+      "enSha256": "01a4b79706257e6f2e2fb1fcf4086f78d4d49526509d564916597b416289a74e",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.83,
+          462.02,
+          274.69,
+          515.22
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p45-T1-R06.png",
+        "cropSha256": "d555b530245d332e3c8851e98ee4aab99b25082922353385de00771457f0d7de",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 45,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 44,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p45-T1-R06",
+      "page": 45,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.83,
+        515.21,
+        274.69,
+        612.2
+      ],
+      "en": "(cid:120) TO BE USED BY CERTIFIED APPLICATORS ONLY –NOTTO BE USED BY UNCERTIFIED PERSONS WORKING UNDER THE SUPERVISION OF A CERTIFIED APPLICATOR.",
+      "enSha256": "e7cca7c7a3d6c4e2dd9c42593311882b4f591d34dac2a72f462d5520cdfc256d",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.83,
+          515.21,
+          274.69,
+          612.2
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p45-T1-R07.png",
+        "cropSha256": "be73534461bf8a832dc3747e233c40394e396f83da2db1a758bc081bfa283bd8",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 45,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 44,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p45-T1-R07",
+      "page": 45,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.82,
+        62.66,
+        274.69,
+        550.74
+      ],
+      "en": "Applicators and other handlers (other than Mixers and Loaders) must wear (cid:120) Long-sleeve shirt and long pants (cid:120) Shoes plus socks (cid:120) Protective eyewear (cid:120) waterproof gloves, except wear chemical- resistant gloves (Barrier Laminate, Nitrile Rubber ≥ 14 mils, Neoprene Rubber ≥ 14 mils, or Viton® ≥14 mils gloves) when mixed with oil. (cid:120) For other handlers (other than mixers and loaders): Wear a minimum of a NIOSH- approved particulate filtering facepiece respirator with any R or P filter; OR a NIOSH- approved elastomeric particulate respirator with any R or P filter; OR a NIOSH-approved powered air purifying respirator with HE filters. (cid:120) For applicators: When applying to 80 acres or less in a 24-hour period, if not using an enclosed cab, applicators must wear a minimum of a NIOSH-approved particulate filtering facepiece respirator with any R or P filter; OR a NIOSH-approved elastomeric particulate respirator with any R or P filter; OR a NIOSH-approved powered air purifying respirator with HE filters. (cid:120) For applicators: When applying to more than 80 acres in a 24-hour period, applications must be made using an enclosed cab. Enclosed cabs must have a nonporous barrier that totally surrounds occupant and prevents contact with pesticides outside of the cab.",
+      "enSha256": "c8c8e0e9df87f72c79f32061d6bdc93742ac1d129516c09a8b5b764d97730712",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.82,
+          62.66,
+          274.69,
+          550.74
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p46-T1-R01.png",
+        "cropSha256": "81ee0a9354bfc9f377a72afef90c08cb19e325cc9fd5ce9c035db9d2d0c2320a",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 46,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 45,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p46-T1-R01",
+      "page": 46,
+      "route": null,
+      "section": "PPE",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.82,
+        550.73,
+        274.69,
+        756.49
+      ],
+      "en": "Mixers and Loaders must wear (cid:120) Long-sleeve shirt and long pants (cid:120) Shoes plus socks (cid:120) NIOSH-approved particulate filtering facepiece respirator with any R or P filter; OR a NIOSH-approved elastomeric particulate respirator with any R or P filter; OR a NIOSH- approved powered air purifying respirator with HE filters. (cid:120) waterproof gloves, except wear chemical- resistant gloves (Barrier Laminate, Nitrile Rubber ≥ 14 mils, Neoprene Rubber ≥ 14 mils, or Viton® ≥14 mils gloves) when mixed with oil. (cid:120) Chemical-resistant apron (cid:120) Face shield",
+      "enSha256": "953db77478eabee5c86c48b285f6ce24478aafeafc1ef66dc8b12fc0dcdf05ff",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.82,
+          550.73,
+          274.69,
+          756.49
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p46-T1-R02.png",
+        "cropSha256": "887a49fde5daa85c1f448257edbfdb0b2e26e4fc117ccbe0068708d8f7113b78",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 46,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 45,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p46-T1-R02",
+      "page": 46,
+      "route": null,
+      "section": "PPE",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.82,
+        90.97,
+        274.69,
+        140.46
+      ],
+      "en": "(cid:120) Remove clothing/PPE immediately if pesticide gets inside. Then wash thoroughly and put on clean clothing.",
+      "enSha256": "9ed023d934b84e24bf1c78a2f9d8588d60d72bf3959e6776f280c754efba2eca",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.82,
+          90.97,
+          274.69,
+          140.46
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p47-T1-R02.png",
+        "cropSha256": "27afabd92e7f51774e6dc5b4a5d34863cf529d865caa4360afae2cd0e081db80",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 47,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 46,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p47-T1-R02",
+      "page": 47,
+      "route": null,
+      "section": "PPE",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.82,
+        140.45,
+        274.69,
+        176.46
+      ],
+      "en": "(cid:120) Remove and wash contaminated clothing before wearing again.",
+      "enSha256": "6d0c14ed77c2cf50fe139d6f4d6aee026101a09e61a33a78f889af76ddc7927d",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.82,
+          140.45,
+          274.69,
+          176.46
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p47-T1-R03.png",
+        "cropSha256": "b05f27c4661337710e2dd3d9115e0c53aaa78bc1c9ec08838adfd6e17e794396",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 47,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 46,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p47-T1-R03",
+      "page": 47,
+      "route": null,
+      "section": "PPE",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.83,
+        62.66,
+        274.69,
+        165.66
+      ],
+      "en": "(cid:120) Discard clothing and other absorbent materials that have been drenched or heavily contaminated with paraquat. Do not reuse them. Follow the manufacturer's instructions for cleaning/maintaining PPE. If no such instructions for washing PPE exist, use detergent and hot water.",
+      "enSha256": "7bdb5db3355f18ee83f930a87754696f70fb9cc95f4b337eceed71496c322805",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.83,
+          62.66,
+          274.69,
+          165.66
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p48-T1-R01.png",
+        "cropSha256": "66ca375de823c60f38f3a568de33ae00ac03297ff7c9512b8bdd70c1aabe670c",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 48,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 47,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p48-T1-R01",
+      "page": 48,
+      "route": null,
+      "section": "PPE",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.83,
+        165.65,
+        274.69,
+        201.68
+      ],
+      "en": "(cid:120) Keep and wash PPE separately from other laundry.",
+      "enSha256": "5bd75418612e20f5ff552de11edc7eff6f3a96132c6acfdb551a04149e94b9b5",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.83,
+          165.65,
+          274.69,
+          201.68
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p48-T1-R02.png",
+        "cropSha256": "5ee67bfc8624557a467f54c1602cb8ae7303cdcdb8781d0e91a49826cbe17be1",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 48,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 47,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p48-T1-R02",
+      "page": 48,
+      "route": null,
+      "section": "PPE",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.83,
+        201.67,
+        274.69,
+        237.68
+      ],
+      "en": "(cid:120) Refer to the product label for more information.",
+      "enSha256": "248d2b1071cb72e6a79a264aaa9fb68676856c7e70742ae41aac0d2d53872d81",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.83,
+          201.67,
+          274.69,
+          237.68
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p48-T1-R03.png",
+        "cropSha256": "f5a8c8dde49f57298116fbca85133952e0bbb894a6bc4a4f560b6be67da1e64f",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 48,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 47,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p48-T1-R03",
+      "page": 48,
+      "route": null,
+      "section": "PPE",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.83,
+        237.67,
+        274.69,
+        340.81
+      ],
+      "en": "(cid:120) DO NOT tank mix this product with any pest control products other than those listed on the [Willowood Paraquat 3 SL] {or} [this product] label. [Willowood Paraquat 3 SL] {or} [this product] is compatible with the tank mix partners listed on this label.",
+      "enSha256": "e6179ffd20869efc182e7f20cdc39c4ad9eff6d844f2c89b428c504fb0bd0ce9",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.83,
+          237.67,
+          274.69,
+          340.81
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p48-T1-R04.png",
+        "cropSha256": "741d6cf45410ac9c8f9472deceedc7604a2084582f57578ad0ba350e503da2fa",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 48,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 47,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p48-T1-R04",
+      "page": 48,
+      "route": null,
+      "section": "PPE",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        46.1,
+        340.8,
+        269.17,
+        362.41
+      ],
+      "en": "FIRST AID",
+      "enSha256": "ffa9bf417b5504d1601dc5fc6c640e6c957342d04c225f7b8a716bf1a095691f",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          46.1,
+          340.8,
+          269.17,
+          362.41
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p48-T1-R05.png",
+        "cropSha256": "651e4bfeaacbe78fd49292eaafeb6870ef4ede0312b4357c7c843c102c90cbf3",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 48,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 47,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p48-T1-R05",
+      "page": 48,
+      "route": null,
+      "section": "FIRST_AID",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.83,
+        362.4,
+        274.69,
+        537.54
+      ],
+      "en": "(cid:120) If swallowed: SPEED IS ESSENTIAL. Immediate medical attention is required. Administer either activated charcoal (100g for adults or 2g/kg body weight in children) or Fuller's Earth (15% solution; 1 liter for adults or 15ml/kg body weight in children). DO NOT USE SUPPLEMENTAL OXYGEN. Call a poison control center or doctor IMMEDIATELY for treatment advice. Do not give anything by mouth to an unconscious person.",
+      "enSha256": "a024ca1fe1effa7e49ca4643dab6ab41d95e595cabe25f0b5f9871e7b6ea1c86",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.83,
+          362.4,
+          274.69,
+          537.54
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p48-T1-R06.png",
+        "cropSha256": "8204834cdc0d5731c5ab7a15780850947495a4932b86350d1ccbd1465cd5adb6",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 48,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 47,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p48-T1-R06",
+      "page": 48,
+      "route": null,
+      "section": "FIRST_AID",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.83,
+        537.53,
+        274.69,
+        648.71
+      ],
+      "en": "(cid:120) If inhaled: Move person to fresh air. The odor of this product is from the alerting agent, which has been added, not from the paraquat. If person is not breathing, call 911 or an ambulance. Call a poison control center or doctor for further treatment advice.",
+      "enSha256": "ebf787c44637abf3966014507df151648375570f2808c8689e2c5f48f65d644a",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.83,
+          537.53,
+          274.69,
+          648.71
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p48-T1-R07.png",
+        "cropSha256": "5b26947ae2777275f0b2ef52b8371e578facdf103b7712befd13cb17fd8316fa",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 48,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 47,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p48-T1-R07",
+      "page": 48,
+      "route": null,
+      "section": "FIRST_AID",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.83,
+        648.7,
+        274.69,
+        756.01
+      ],
+      "en": "(cid:120) If in eyes: Hold eye open and rinse slowly and gently with clean water for 15-20 minutes. Remove contact lenses, if present, after the first 5 minutes, then continue rinsing eye. Call a poison control center or doctor for treatment advice.",
+      "enSha256": "98d1efcd424c2263510ca249a66af19c9ba0c3f38646a704e8e993eac4334af9",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.83,
+          648.7,
+          274.69,
+          756.01
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p48-T1-R08.png",
+        "cropSha256": "d37d9cb1f58751803cd8efb207795490e17efe727bc5563926bd432d6a6c9a48",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 48,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 47,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p48-T1-R08",
+      "page": 48,
+      "route": null,
+      "section": "FIRST_AID",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.82,
+        92.65,
+        274.69,
+        254.72
+      ],
+      "en": "(cid:120) If on skin or clothing: Take off contaminated clothing. IMMEDIATELY wash the affected area with soap and water and rinse for 15-20 minutes. Prolonged contact will cause severe irritation. Contact with irritated skin or a cut or repeated contact with intact skin may result in poisoning. GET MEDICAL ATTENTION. Call a poison control center or doctor for treatment advice.",
+      "enSha256": "6acad1fd390f46039128226bf92a1aff3e8eea62bed9248b72e9a4e9dfb535f3",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.82,
+          92.65,
+          274.69,
+          254.72
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p49-T1-R02.png",
+        "cropSha256": "05164d22f3faab9e50014e32f067b43afb095e66d97e55f6d45bfe6c77dd2f5f",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 49,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 48,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p49-T1-R02",
+      "page": 49,
+      "route": null,
+      "section": "FIRST_AID",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.82,
+        254.71,
+        274.69,
+        314.99
+      ],
+      "en": "(cid:120) Have the product container or label with you when calling a poison control center or doctor, or going for treatment.",
+      "enSha256": "b3824d54e33c380b54ad830b9561e0acc9846e23e1a5728cdfe1f62b74d65f82",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.82,
+          254.71,
+          274.69,
+          314.99
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p49-T1-R03.png",
+        "cropSha256": "f7e87d00165d96c0c879ab137e1d0f9575e5c952aca1cbb0fd9e6f1f5b909f05",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 49,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 48,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p49-T1-R03",
+      "page": 49,
+      "route": null,
+      "section": "FIRST_AID",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.82,
+        314.98,
+        274.69,
+        349.09
+      ],
+      "en": "Please refer to the product label for further information.",
+      "enSha256": "3b2492ecb49011c5794c3c8bf1dee01859b0b1a89b67e03d4d7c717ab6173e1f",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.82,
+          314.98,
+          274.69,
+          349.09
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p49-T1-R04.png",
+        "cropSha256": "65c81720268973b0a0cce51d9d5814e1d5f3b92e1fefe05b0edf29ea6ed5dc7f",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 49,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 48,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p49-T1-R04",
+      "page": 49,
+      "route": null,
+      "section": "FIRST_AID",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.82,
+        349.08,
+        274.69,
+        424.71
+      ],
+      "en": "For 24-hour medical emergency assistance (human or animal) call (800) 222-1222 or chemical emergency assistance (spill, leak, fire or accident) call ChemTrec at (800) 424-9300.",
+      "enSha256": "84dcccc60b40a33dafcf342cd470eac1a46c3614e7fb34c295c41020ed1506b9",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.82,
+          349.08,
+          274.69,
+          424.71
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p49-T1-R05.png",
+        "cropSha256": "bcf604d1f50e1467496b2cb238e1165b7526da06a082b66f0161e80133dee784",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 49,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 48,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p49-T1-R05",
+      "page": 49,
+      "route": null,
+      "section": "FIRST_AID",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        40.82,
+        424.7,
+        274.69,
+        477.51
+      ],
+      "en": "For non-emergency product information call 877- 679-9963.",
+      "enSha256": "796232da97b1ebe55cb20981bbf54cb0078c4e20b91c628116fb131f22e3d584",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": [
+          40.82,
+          424.7,
+          274.69,
+          477.51
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+        "cropPath": "evidence/087290-00035-20220824/crops/en/087290-00035-20220824-p49-T1-R06.png",
+        "cropSha256": "753c2103f5c52450655cde897e957929170b79d34c578a6f1ff603d114d1def1",
+        "documentId": "087290-00035-20220824-supplement-2018-08-31",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": null,
+        "pageImageSha256": null,
+        "pageNumber": 49,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 48,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "087290-00035-20220824-p49-T1-R06",
+      "page": 49,
+      "route": null,
+      "section": "FIRST_AID",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    }
+  ],
+  "synthetic": false
+}

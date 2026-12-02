@@ -1,0 +1,74 @@
+[
+  {
+    "canonical": "{\"a\":[1,2.5,72,null,true,\"x\"],\"b\":1}",
+    "doc": {
+      "a": [
+        1,
+        2.5,
+        72.0,
+        null,
+        true,
+        "x"
+      ],
+      "b": 1
+    },
+    "sha256": "d7750504419e64cdf77e75ea97cd7850da0bea925b212dba91f4d44b580fa5a8"
+  },
+  {
+    "canonical": "{\"bbox\":[72,80.5,400,92.25],\"n\":0,\"neg\":-3,\"pct\":20}",
+    "doc": {
+      "bbox": [
+        72.0,
+        80.5,
+        400.0,
+        92.25
+      ],
+      "n": 0,
+      "neg": -3,
+      "pct": 20.0
+    },
+    "sha256": "d7be6f5d96a24bf818b929b0173910305ad4aac5ce3c3067e8fe93badf233244"
+  },
+  {
+    "canonical": "{\"emoji\":\"😀\",\"text\":\"café ñ ≥ 14 \\\"quoted\\\" back\\\\slash\\nnewline\\ttab\"}",
+    "doc": {
+      "emoji": "😀",
+      "text": "café ñ ≥ 14 \"quoted\" back\\slash\nnewline\ttab"
+    },
+    "sha256": "8d0ade50ec4ae2227eb6d2a5548c0c6416bae4f7707944704eafa736e88df752"
+  },
+  {
+    "canonical": "{\"nested\":{\"x\":[[1],[2,[3]]],\"y\":[],\"z\":{}}}",
+    "doc": {
+      "nested": {
+        "x": [
+          [
+            1
+          ],
+          [
+            2,
+            [
+              3
+            ]
+          ]
+        ],
+        "y": [],
+        "z": {}
+      }
+    },
+    "sha256": "238ce29cd80dec73a3d0844110dc3a8c8edf76bdef4f58e1dc35eaa943d8f541"
+  },
+  {
+    "canonical": "{}",
+    "doc": {},
+    "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+    "canonical": "{\"a\":2,\"kéy\":1}",
+    "doc": {
+      "a": 2,
+      "kéy": 1
+    },
+    "sha256": "d16b7fde5210f3942be101be3df93a4ef1290f2e99c4cfef86375cbd7f25747e"
+  }
+]

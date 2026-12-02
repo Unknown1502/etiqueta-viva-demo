@@ -1,0 +1,119 @@
+{
+  "generatedAt": "2026-01-01T00:00:00+00:00",
+  "indexHash": "e5f5c4ff848792163d9bec19f97fe716599b451ec8e97ac305079828025786b6",
+  "products": [
+    {
+      "aliases": [
+        "61842-55",
+        "352-384"
+      ],
+      "labels": [
+        {
+          "acceptedDate": "2025-07-29",
+          "bytes": 7780,
+          "complete": true,
+          "contentHash": "45b5705555c54b51d9681e46cac5f006ed09b173cd36b35c07556b621aed5666",
+          "coverage": {
+            "ambiguous": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "awaitingReview": {
+              "count": 1,
+              "percentOfStatements": 20.0
+            },
+            "guideExact": {
+              "count": 1,
+              "percentOfStatements": 20.0
+            },
+            "humanReviewed": {
+              "count": 1,
+              "percentOfStatements": 20.0
+            },
+            "note": "Counts are per source and are not summed into one percentage.",
+            "officialLabelTranslation": {
+              "count": 1,
+              "percentOfStatements": 20.0
+            },
+            "rejected": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "staleVersion": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "statements": 5,
+            "template": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "untranslated": {
+              "count": 1,
+              "percentOfStatements": 20.0
+            }
+          },
+          "documentBytes": 68,
+          "documentPath": "labels/061842-00055-20250729.pdf",
+          "documentSha256": "ba14e8def9a7b8f72cf90a9690240163acffcdb281e4f7b6ed301ae773d374ce",
+          "labelFileId": "061842-00055-20250729",
+          "path": "packages/061842-00055-20250729/45b5705555c54b51d9681e46cac5f006ed09b173cd36b35c07556b621aed5666.json",
+          "publishedAt": "2026-01-01T00:00:00+00:00",
+          "synthetic": true
+        }
+      ],
+      "name": "SYNTHETIC PRODUCT",
+      "productId": "61842-55",
+      "registrant": "SYNTHETIC CO",
+      "relationships": [
+        {
+          "fromRegNo": "352-384",
+          "previousCompany": "SYNTHETIC PREVIOUS CO",
+          "provenance": {
+            "field": "transfer_history",
+            "recordPath": "synthetic/ppls.json",
+            "recordSha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "source": "SYNTHETIC"
+          },
+          "toRegNo": "61842-55",
+          "transferDate": "2023-01-12",
+          "transferDateStatus": "SOURCE_PROVIDED",
+          "type": "TRANSFER"
+        },
+        {
+          "brandStatus": "ACTIVE",
+          "name": "SYNTHETIC BRAND LV",
+          "provenance": {
+            "field": "altbrandnames",
+            "recordPath": "synthetic/ppls.json",
+            "recordSha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "source": "SYNTHETIC"
+          },
+          "regNo": "61842-55",
+          "type": "ALTERNATE_BRAND"
+        }
+      ],
+      "sourceDocuments": [
+        {
+          "containerBytes": 68,
+          "containerSha256": "ba14e8def9a7b8f72cf90a9690240163acffcdb281e4f7b6ed301ae773d374ce",
+          "documentDate": "2025-07-29",
+          "documentId": "061842-00055-20250729-synthetic-main",
+          "kind": "MAIN_LABEL_FILE",
+          "labelFileId": "061842-00055-20250729",
+          "pageRange": [
+            1,
+            2
+          ],
+          "productId": "61842-55",
+          "provenanceNote": "SYNTHETIC test document.",
+          "schemaVersion": "1.0.0",
+          "sourceUrl": "https://example.invalid/x.pdf",
+          "workerAccess": "ALLOWED"
+        }
+      ]
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "synthetic": true
+}

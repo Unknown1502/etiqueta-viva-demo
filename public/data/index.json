@@ -1,0 +1,360 @@
+{
+  "catalogMode": "PREBUILT_STATIC",
+  "generatedAt": "2026-11-27T00:00:00+00:00",
+  "indexHash": "b912f656786cc235cb1e423a5efdd3ca98e4bdb36ae7b2068ac29a97ee97779b",
+  "lastRefreshedAt": "2026-11-27",
+  "livePplsStatus": "OPTIONAL_UNAVAILABLE_AT_BUILD",
+  "products": [
+    {
+      "aliases": [
+        "87290-35"
+      ],
+      "dataMode": "PREBUILT_STATIC",
+      "decisionNumber": "578845",
+      "labels": [
+        {
+          "acceptedDate": "2022-08-24",
+          "bytes": 56294,
+          "complete": true,
+          "contentHash": "f8b860731b65ba6f2014cb3442639336d86bb8c1ffcd2eb487cba0fb967a8572",
+          "coverage": {
+            "ambiguous": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "awaitingReview": {
+              "count": 35,
+              "percentOfStatements": 100.0
+            },
+            "guideExact": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "humanReviewed": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "note": "Counts are per source and are not summed into one percentage.",
+            "officialLabelTranslation": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "rejected": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "staleVersion": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "statements": 35,
+            "template": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            },
+            "untranslated": {
+              "count": 0,
+              "percentOfStatements": 0.0
+            }
+          },
+          "documentBytes": 724611,
+          "documentPath": "labels/087290-00035-20220824-main-p01-40.pdf",
+          "documentSha256": "b9cd360ca20cb5c4417264f2be7dd2ab44f215c277f6f3340917a99d745d012f",
+          "labelFileId": "087290-00035-20220824",
+          "path": "packages/087290-00035-20220824/f8b860731b65ba6f2014cb3442639336d86bb8c1ffcd2eb487cba0fb967a8572.json",
+          "publishedAt": "2026-11-27T00:00:00+00:00",
+          "synthetic": false
+        }
+      ],
+      "lastRefreshedAt": "2026-11-26",
+      "name": "WILLOWOOD PARAQUAT CONCENTRATE",
+      "productId": "87290-35",
+      "registrant": "GENERIC CROP SCIENCE, LCC (as recorded in PPLS)",
+      "relationships": [
+        {
+          "brandStatus": "ACTIVE",
+          "name": "FBN Paraquat 3 SL",
+          "provenance": {
+            "field": "altbrandnames",
+            "recordPath": "benchmark/g1/corpus/ppls/87290-35.json",
+            "recordSha256": "7d4f051c4e2f28d4348e75530d404744eab17896b6a8ba4000938d026875b6e5",
+            "source": "EPA_PPLS"
+          },
+          "regNo": "87290-35",
+          "type": "ALTERNATE_BRAND"
+        },
+        {
+          "brandStatus": "ACTIVE",
+          "name": "Farmers First TM Paraquat 3 SL",
+          "provenance": {
+            "field": "altbrandnames",
+            "recordPath": "benchmark/g1/corpus/ppls/87290-35.json",
+            "recordSha256": "7d4f051c4e2f28d4348e75530d404744eab17896b6a8ba4000938d026875b6e5",
+            "source": "EPA_PPLS"
+          },
+          "regNo": "87290-35",
+          "type": "ALTERNATE_BRAND"
+        },
+        {
+          "brandStatus": "ACTIVE",
+          "name": "WILLOWOOD PARAQUAT 3SL",
+          "provenance": {
+            "field": "altbrandnames",
+            "recordPath": "benchmark/g1/corpus/ppls/87290-35.json",
+            "recordSha256": "7d4f051c4e2f28d4348e75530d404744eab17896b6a8ba4000938d026875b6e5",
+            "source": "EPA_PPLS"
+          },
+          "regNo": "87290-35",
+          "type": "ALTERNATE_BRAND"
+        }
+      ],
+      "restrictedUse": true,
+      "signalWord": "DANGER",
+      "sourceDocuments": [
+        {
+          "containerBytes": 995406,
+          "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+          "derivedExtract": {
+            "bytes": 724611,
+            "disclosure": "Main label — derived extract, pages 1–40 of the source PDF. Not an independently published EPA file.",
+            "documentPath": "labels/087290-00035-20220824-main-p01-40.pdf",
+            "kind": "DERIVED_PAGE_EXTRACT",
+            "pageRange": [
+              1,
+              40
+            ],
+            "parentContainerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+            "sha256": "b9cd360ca20cb5c4417264f2be7dd2ab44f215c277f6f3340917a99d745d012f"
+          },
+          "documentDate": "2022-08-24",
+          "documentId": "087290-00035-20220824-main-2022-08-24",
+          "kind": "MAIN_LABEL_FILE",
+          "labelFileId": "087290-00035-20220824",
+          "pageContentDigest": {
+            "algorithm": "ev-page-content-sha256",
+            "isOriginalFileHash": false,
+            "pages": [
+              1,
+              40
+            ],
+            "role": "DERIVED_SECONDARY_IDENTIFIER",
+            "sha256": "b129a842eeb84e0f3acf396412beed9b1897544cfd2d2f3be3484acb8ee17d14",
+            "version": 1
+          },
+          "pageRange": [
+            1,
+            40
+          ],
+          "productId": "87290-35",
+          "provenanceNote": "Main PPLS label file accepted 2022-08-24 under EPA Decision 578845. Pages 1-2 are EPA correspondence; main labeling follows.",
+          "schemaVersion": "1.0.0",
+          "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/087290-00035-20220824.pdf",
+          "workerAccess": "ALLOWED"
+        },
+        {
+          "approvalNotationDate": "2018-11-14",
+          "containedInDocumentId": "087290-00035-20220824-main-2022-08-24",
+          "containerBytes": 995406,
+          "containerSha256": "63e1707609a5cc43044936082f82f7053c29995a8277634478a5913d94239ea6",
+          "documentDate": "2018-08-31",
+          "documentId": "087290-00035-20220824-supplement-2018-08-31",
+          "kind": "BILINGUAL_SUPPLEMENTAL_MATERIAL",
+          "labelFileId": "087290-00035-20220824",
+          "pageContentDigest": {
+            "algorithm": "ev-page-content-sha256",
+            "isOriginalFileHash": false,
+            "pages": [
+              41,
+              49
+            ],
+            "role": "DERIVED_SECONDARY_IDENTIFIER",
+            "sha256": "693d28dc27770a844b32b97e7e2840a7602c6e913843d341aedfaaf716de5dcb",
+            "version": 1
+          },
+          "pageRange": [
+            41,
+            49
+          ],
+          "productId": "87290-35",
+          "provenanceNote": "Related supplemental material identifies August 31, 2018 and carries an EPA Approved Nov. 14, 2018 notation. It is versioned separately; this import does not claim the Spanish wording was newly approved in 2022 or separately reviewed as a translation.",
+          "schemaVersion": "1.0.0",
+          "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/087290-00035-20220824.pdf",
+          "workerAccess": "REVIEWER_ONLY"
+        }
+      ],
+      "status": "Active"
+    },
+    {
+      "aliases": [
+        "61842-55",
+        "352-384"
+      ],
+      "dataMode": "PREBUILT_STATIC",
+      "extractionStatus": "OCR_OR_PAGE_IMAGE_REVIEW_REQUIRED",
+      "labels": [
+        {
+          "acceptedDate": "2025-07-29",
+          "bytes": 6571,
+          "complete": false,
+          "contentHash": "74d1340643cc533d91990ddb1638e6a2a93c26b4b8c1c33cf709f7d9fab01eec",
+          "coverage": {
+            "ambiguous": {
+              "count": 0,
+              "percentOfStatements": null
+            },
+            "awaitingReview": {
+              "count": 0,
+              "percentOfStatements": null
+            },
+            "guideExact": {
+              "count": 0,
+              "percentOfStatements": null
+            },
+            "humanReviewed": {
+              "count": 0,
+              "percentOfStatements": null
+            },
+            "note": "Counts are per source and are not summed into one percentage.",
+            "officialLabelTranslation": {
+              "count": 0,
+              "percentOfStatements": null
+            },
+            "rejected": {
+              "count": 0,
+              "percentOfStatements": null
+            },
+            "staleVersion": {
+              "count": 0,
+              "percentOfStatements": null
+            },
+            "statements": 0,
+            "template": {
+              "count": 0,
+              "percentOfStatements": null
+            },
+            "untranslated": {
+              "count": 0,
+              "percentOfStatements": null
+            }
+          },
+          "documentBytes": 1457894,
+          "documentPath": "labels/061842-00055-20250729.pdf",
+          "documentSha256": "e059bec7e83132eade0ed768e1ef76083ec5ee07b470b01e5aa3bc8fd8880add",
+          "labelFileId": "061842-00055-20250729",
+          "path": "packages/061842-00055-20250729/74d1340643cc533d91990ddb1638e6a2a93c26b4b8c1c33cf709f7d9fab01eec.json",
+          "publishedAt": "2026-11-27T00:00:00+00:00",
+          "synthetic": false
+        }
+      ],
+      "lastRefreshedAt": "2026-11-27",
+      "name": "Lannate® LV INSECTICIDE",
+      "productId": "61842-55",
+      "registrant": "TESSENDERLO KERLEY, INC.",
+      "relationships": [
+        {
+          "fromRegNo": "352-384",
+          "previousCompany": "CORTEVA AGRISCIENCE, LLC",
+          "provenance": {
+            "field": "transfer_history",
+            "recordPath": "data/source-documents/061842-00055-20250729/ppls-352-384.json",
+            "recordSha256": "4b79b9bbcfe06d1b3d322552f869611e0e4be50c12067cb68f91ec0be0e62596",
+            "source": "EPA_PPLS"
+          },
+          "supportingLabelFiles": [
+            "000352-00384-19821007.pdf",
+            "000352-00384-19830215.pdf",
+            "000352-00384-19830408.pdf",
+            "000352-00384-19851031.pdf",
+            "000352-00384-19860213.pdf",
+            "000352-00384-19860617.pdf",
+            "000352-00384-19910723.pdf",
+            "000352-00384-19920731.pdf",
+            "000352-00384-19930317.pdf",
+            "000352-00384-19930511.pdf",
+            "000352-00384-19930921.pdf",
+            "000352-00384-19931004.pdf",
+            "000352-00384-19940217.pdf",
+            "000352-00384-20010508.pdf",
+            "000352-00384-20011022.pdf",
+            "000352-00384-20011228.pdf",
+            "000352-00384-20050523.pdf",
+            "000352-00384-20070924.pdf",
+            "000352-00384-20080310.pdf",
+            "000352-00384-20090708.pdf",
+            "000352-00384-20101208.pdf",
+            "000352-00384-20131125.pdf",
+            "000352-00384-20150304.pdf",
+            "000352-00384-20150316.pdf",
+            "000352-00384-20161128.pdf",
+            "000352-00384-20200720.pdf"
+          ],
+          "toRegNo": "61842-55",
+          "transferDate": "2023-01-12",
+          "transferDateStatus": "SOURCE_PROVIDED",
+          "type": "TRANSFER"
+        },
+        {
+          "brandStatus": "INACTIVE",
+          "name": "DUPONT LANNATE LV",
+          "provenance": {
+            "field": "inactive_brand_names",
+            "recordPath": "data/source-documents/061842-00055-20250729/ppls-352-384.json",
+            "recordSha256": "4b79b9bbcfe06d1b3d322552f869611e0e4be50c12067cb68f91ec0be0e62596",
+            "source": "EPA_PPLS"
+          },
+          "regNo": "61842-55",
+          "type": "ALTERNATE_BRAND"
+        },
+        {
+          "brandStatus": "INACTIVE",
+          "name": "DUPONT LANNATE LV INSECTICIDE",
+          "provenance": {
+            "field": "inactive_brand_names",
+            "recordPath": "data/source-documents/061842-00055-20250729/ppls-352-384.json",
+            "recordSha256": "4b79b9bbcfe06d1b3d322552f869611e0e4be50c12067cb68f91ec0be0e62596",
+            "source": "EPA_PPLS"
+          },
+          "regNo": "61842-55",
+          "type": "ALTERNATE_BRAND"
+        },
+        {
+          "brandStatus": "ACTIVE",
+          "name": "Lannate® LV",
+          "provenance": {
+            "field": "altbrandnames",
+            "recordPath": "data/source-documents/061842-00055-20250729/ppls-352-384.json",
+            "recordSha256": "4b79b9bbcfe06d1b3d322552f869611e0e4be50c12067cb68f91ec0be0e62596",
+            "source": "EPA_PPLS"
+          },
+          "regNo": "61842-55",
+          "type": "ALTERNATE_BRAND"
+        }
+      ],
+      "restrictedUse": true,
+      "signalWord": "DANGER",
+      "sourceDocuments": [
+        {
+          "containerBytes": 1457894,
+          "containerSha256": "e059bec7e83132eade0ed768e1ef76083ec5ee07b470b01e5aa3bc8fd8880add",
+          "documentDate": "2025-07-29",
+          "documentId": "061842-00055-20250729-main-2025-07-29",
+          "extractionState": "OCR_REQUIRED",
+          "kind": "MAIN_LABEL_FILE",
+          "labelFileId": "061842-00055-20250729",
+          "pageRange": [
+            1,
+            33
+          ],
+          "productId": "61842-55",
+          "provenanceNote": "Genuine EPA PPLS PDF. Pages 3-33 have no usable text layer and need OCR or page-image review. Unreadable text is not evidence that the document contains no Spanish; no Spanish safety associations are imported.",
+          "schemaVersion": "1.0.0",
+          "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/061842-00055-20250729.pdf",
+          "workerAccess": "ALLOWED"
+        }
+      ],
+      "status": "Active"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "synthetic": false
+}

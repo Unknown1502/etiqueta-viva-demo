@@ -1,0 +1,14 @@
+{
+  "name": "Etiqueta Viva",
+  "short_name": "Etiqueta Viva",
+  "description": "Material de apoyo para leer etiquetas de plaguicidas. No sustituye la etiqueta del producto.",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f3d2b",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "builtAt": "2026-01-01T00:00:00+00:00",
+  "capabilityGates": {
+    "guideMatching": {
+      "decision": "PASS",
+      "resultSha256": "synthetic-test",
+      "runId": "synthetic"
+    }
+  },
+  "contentHash": "45b5705555c54b51d9681e46cac5f006ed09b173cd36b35c07556b621aed5666",
+  "coverage": {
+    "ambiguous": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "awaitingReview": {
+      "count": 1,
+      "percentOfStatements": 20.0
+    },
+    "guideExact": {
+      "count": 1,
+      "percentOfStatements": 20.0
+    },
+    "humanReviewed": {
+      "count": 1,
+      "percentOfStatements": 20.0
+    },
+    "note": "Counts are per source and are not summed into one percentage.",
+    "officialLabelTranslation": {
+      "count": 1,
+      "percentOfStatements": 20.0
+    },
+    "rejected": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "staleVersion": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "statements": 5,
+    "template": {
+      "count": 0,
+      "percentOfStatements": 0.0
+    },
+    "untranslated": {
+      "count": 1,
+      "percentOfStatements": 20.0
+    }
+  },
+  "guide": {
+    "edition": "STGPL-2e-2024-12"
+  },
+  "label": {
+    "acceptedDate": "2025-07-29",
+    "complete": true,
+    "documentBytes": 68,
+    "documentPath": "labels/061842-00055-20250729.pdf",
+    "documentSha256": "ba14e8def9a7b8f72cf90a9690240163acffcdb281e4f7b6ed301ae773d374ce",
+    "labelFileId": "061842-00055-20250729",
+    "pages": 2,
+    "sha256": "ba14e8def9a7b8f72cf90a9690240163acffcdb281e4f7b6ed301ae773d374ce",
+    "unreadablePages": [],
+    "url": "https://example.invalid/x.pdf",
+    "versions": [
+      "061842-00055-20250729"
+    ]
+  },
+  "product": {
+    "name": "SYNTHETIC PRODUCT",
+    "productId": "61842-55",
+    "sourceDocuments": [
+      {
+        "containerBytes": 68,
+        "containerSha256": "ba14e8def9a7b8f72cf90a9690240163acffcdb281e4f7b6ed301ae773d374ce",
+        "documentDate": "2025-07-29",
+        "documentId": "061842-00055-20250729-synthetic-main",
+        "kind": "MAIN_LABEL_FILE",
+        "labelFileId": "061842-00055-20250729",
+        "pageRange": [
+          1,
+          2
+        ],
+        "productId": "61842-55",
+        "provenanceNote": "SYNTHETIC test document.",
+        "schemaVersion": "1.0.0",
+        "sourceUrl": "https://example.invalid/x.pdf",
+        "workerAccess": "ALLOWED"
+      }
+    ]
+  },
+  "schemaVersion": "1.0.0",
+  "statements": [
+    {
+      "bbox": [
+        72.0,
+        80.0,
+        400.0,
+        92.0
+      ],
+      "en": "Keep the lid closed.",
+      "enSha256": "9a3ebe18f6e500e886d46c651de262ba5c310f2a8b4dac16e9625e408160cd1a",
+      "es": "[SYNTHETIC-ES-ALPHA]",
+      "esSha256": "361588f173beb362cd2ffcddf74137d5c8f7bfd6ea28cdf627119ce36073b656",
+      "evidence": {
+        "bbox": [
+          72.0,
+          80.0,
+          400.0,
+          92.0
+        ],
+        "bboxStatus": "OK",
+        "containerSha256": "ba14e8def9a7b8f72cf90a9690240163acffcdb281e4f7b6ed301ae773d374ce",
+        "cropPath": "evidence/061842-00055-20250729/crops/en/L-p1-s1.png",
+        "cropSha256": "7333ed90bf404970d5d6de3a77a269cdcef1831da612f18661d6c663ff5bbfd7",
+        "documentId": "061842-00055-20250729-synthetic-main",
+        "lang": "en",
+        "method": "PDFPLUMBER_WORD_UNION",
+        "pageImagePath": "evidence/061842-00055-20250729/pages/page-01.png",
+        "pageImageSha256": "fc569f6a9e3f5913fad0006c08ae594c573a245083418731e50db8adea7a4c11",
+        "pageNumber": 1,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 0,
+        "printedPage": null,
+        "reason": null
+      },
+      "id": "L:p1:s1",
+      "page": 1,
+      "route": null,
+      "section": "PRECAUTIONARY",
+      "source": {
+        "entryRefs": [
+          "E1"
+        ],
+        "esSha256": "361588f173beb362cd2ffcddf74137d5c8f7bfd6ea28cdf627119ce36073b656",
+        "kind": "GUIDE_EXACT"
+      },
+      "status": "VERIFIED_GUIDE_EXACT",
+      "synthetic": true
+    },
+    {
+      "bbox": [
+        72.0,
+        80.0,
+        400.0,
+        92.0
+      ],
+      "en": "Wait 12 hours.",
+      "enSha256": "221c8d09172e96b9ed2d3f649d33a61a75354ecfcbfcb03a25e81083c402921c",
+      "es": "SYNTHETIC 12 horas",
+      "esSha256": "9e6a5b7289ee5ee75179ede93b7889a0b070ebdd7d5b3af0532c8661179b1c97",
+      "id": "L:p1:s2",
+      "page": 1,
+      "route": null,
+      "section": "PPE",
+      "source": {
+        "approvers": [
+          "u-appr"
+        ],
+        "author": "u-trans",
+        "kind": "HUMAN",
+        "requestId": "req-1",
+        "review": {
+          "actor": "u-appr",
+          "decision": "APPROVE"
+        },
+        "reviewer": "u-appr",
+        "reviewerQualification": "rq-1",
+        "translatorQualification": "tq-1"
+      },
+      "status": "HUMAN_REVIEWED",
+      "synthetic": true
+    },
+    {
+      "bbox": [
+        72.0,
+        80.0,
+        400.0,
+        92.0
+      ],
+      "en": "Do not contaminate water.",
+      "enSha256": "80c395d1257582bf917708ca97024fbb64e0473a308205c4c1aecdc7d4824f4c",
+      "es": "[SYNTHETIC-ES-ALPHA]",
+      "esSha256": "361588f173beb362cd2ffcddf74137d5c8f7bfd6ea28cdf627119ce36073b656",
+      "id": "L:p1:s3",
+      "page": 1,
+      "route": null,
+      "section": "ENV",
+      "source": {
+        "associatedBy": "system",
+        "confirmedBy": "u-appr",
+        "documentBytes": 68,
+        "documentId": "061842-00055-20250729",
+        "documentSha256": "ba14e8def9a7b8f72cf90a9690240163acffcdb281e4f7b6ed301ae773d374ce",
+        "documentVersionDate": "2025-07-29",
+        "enBbox": [
+          72.0,
+          80.0,
+          400.0,
+          92.0
+        ],
+        "enPage": 1,
+        "esBbox": [
+          72.0,
+          80.0,
+          400.0,
+          92.0
+        ],
+        "esPage": 2,
+        "extractionMethod": "synthetic-test",
+        "extractionState": "EXTRACTED",
+        "kind": "OFFICIAL_LABEL",
+        "labelFileId": "061842-00055-20250729",
+        "labelSha256": "ba14e8def9a7b8f72cf90a9690240163acffcdb281e4f7b6ed301ae773d374ce",
+        "productId": "61842-55",
+        "sourceUrl": "https://example.invalid/x.pdf"
+      },
+      "status": "VERIFIED_OFFICIAL_LABEL",
+      "synthetic": true
+    },
+    {
+      "bbox": [
+        72.0,
+        80.0,
+        400.0,
+        92.0
+      ],
+      "en": "Store in a cool place.",
+      "enSha256": "a63a95dec20cabfad4a67aab2d4b62fd46106998ac8d01c41d6d7943ecb87a19",
+      "es": null,
+      "esSha256": null,
+      "evidence": {
+        "bbox": null,
+        "bboxStatus": "UNAVAILABLE",
+        "containerSha256": "ba14e8def9a7b8f72cf90a9690240163acffcdb281e4f7b6ed301ae773d374ce",
+        "cropPath": null,
+        "cropSha256": null,
+        "documentId": "061842-00055-20250729-synthetic-main",
+        "lang": "en",
+        "method": "PDFPLUMBER_TABLE_CELL",
+        "pageImagePath": "evidence/061842-00055-20250729/pages/page-01.png",
+        "pageImageSha256": "fc569f6a9e3f5913fad0006c08ae594c573a245083418731e50db8adea7a4c11",
+        "pageNumber": 1,
+        "pageSize": [
+          612.0,
+          792.0
+        ],
+        "pdfPageIndex": 0,
+        "printedPage": null,
+        "reason": "CELL_TEXT_MISMATCH"
+      },
+      "id": "L:p1:s4",
+      "page": 1,
+      "route": null,
+      "section": "STORAGE",
+      "status": "UNAVAILABLE",
+      "synthetic": false
+    },
+    {
+      "bbox": [
+        72.0,
+        80.0,
+        400.0,
+        92.0
+      ],
+      "en": "Keep dry.",
+      "enSha256": "550ccbf6ee341fd9b731ee0437fd8bba91df94af3f6352476dada51f0a69c103",
+      "es": null,
+      "esSha256": null,
+      "id": "L:p1:s5",
+      "page": 1,
+      "route": null,
+      "section": "STORAGE",
+      "status": "PENDING_REVIEW",
+      "synthetic": false
+    }
+  ],
+  "synthetic": true
+}

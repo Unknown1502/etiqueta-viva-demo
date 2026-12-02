@@ -1,0 +1,117 @@
+[
+  {
+    "input": "352-384",
+    "status": "OK",
+    "value": "352-384"
+  },
+  {
+    "input": " 352 – 384 ",
+    "status": "OK",
+    "value": "352-384"
+  },
+  {
+    "input": "000352-00384",
+    "status": "OK",
+    "value": "352-384"
+  },
+  {
+    "input": "352‑384",
+    "status": "OK",
+    "value": "352-384"
+  },
+  {
+    "input": "352.384",
+    "status": "OK",
+    "value": "352-384"
+  },
+  {
+    "input": "352 384",
+    "status": "OK",
+    "value": "352-384"
+  },
+  {
+    "input": "100-1295-AA",
+    "status": "INVALID",
+    "value": null
+  },
+  {
+    "input": "432-1234-5678",
+    "status": "OK",
+    "value": "432-1234-5678"
+  },
+  {
+    "input": "352384",
+    "status": "INVALID",
+    "value": null
+  },
+  {
+    "input": "",
+    "status": "INVALID",
+    "value": null
+  },
+  {
+    "input": "   ",
+    "status": "INVALID",
+    "value": null
+  },
+  {
+    "input": "abc",
+    "status": "INVALID",
+    "value": null
+  },
+  {
+    "input": "352-",
+    "status": "INVALID",
+    "value": null
+  },
+  {
+    "input": "-384",
+    "status": "INVALID",
+    "value": null
+  },
+  {
+    "input": "352-384-1-2",
+    "status": "INVALID",
+    "value": null
+  },
+  {
+    "input": "1234567-1",
+    "status": "INVALID",
+    "value": null
+  },
+  {
+    "input": "1-123456",
+    "status": "INVALID",
+    "value": null
+  },
+  {
+    "input": "352-38x",
+    "status": "INVALID",
+    "value": null
+  },
+  {
+    "input": "CA-190001",
+    "status": "SLN_UNSUPPORTED",
+    "value": null
+  },
+  {
+    "input": "ca 190001",
+    "status": "SLN_UNSUPPORTED",
+    "value": null
+  },
+  {
+    "input": "²-3",
+    "status": "INVALID",
+    "value": null
+  },
+  {
+    "input": "61842-55",
+    "status": "OK",
+    "value": "61842-55"
+  },
+  {
+    "input": "061842-00055",
+    "status": "OK",
+    "value": "61842-55"
+  }
+]
